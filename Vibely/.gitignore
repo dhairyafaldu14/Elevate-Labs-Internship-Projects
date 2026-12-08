@@ -1,0 +1,23 @@
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Dataset and generated feature files
+data/
+
+# Old SVM model (not used)
+*.pkl
+
+# Environment and system files
+.env
+.DS_Store
+Thumbs.db

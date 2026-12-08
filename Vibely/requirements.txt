@@ -1,0 +1,11 @@
+
+tensorflow==2.21.0
+librosa
+numpy
+scikit-learn
+streamlit
+matplotlib
+seaborn
+pandas
+jupyter
+ipykernel
