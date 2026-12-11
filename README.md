@@ -10,6 +10,8 @@ An AI/ML project that classifies news articles as real or fake using Natural Lan
 
 - **Technologies:** Python, NLP, TF-IDF, Linear SVM, Streamlit
 - **GitHub Repository:** [VeriNews AI](https://github.com/dhairyafaldu14/VeriNews-AI)
+- **Live Demo:** [VeriNews AI]( https://verinews-ai.streamlit.app/)
+
 
 ### 2. Vibely – Music Genre Classification
 
